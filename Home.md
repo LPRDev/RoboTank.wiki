@@ -1,5 +1,5 @@
-<a href="https://github.com/LPRDev/RoboTank/blob/master/images/100_9308.jpg">
-<img src="https://github.com/LPRDev/RoboTank/blob/master/images/100_9308.jpg" align="right" width="25%" height="25%">
+<a href="https://github.com/LPRDev/RoboTank/blob/master/images/RobotTank1.jpg">
+<img src="https://github.com/LPRDev/RoboTank/blob/master/images/RoboTank1_small.png" align="right" width="25%" height="25%">
 </a>
 #RoboTank
 
@@ -20,6 +20,8 @@ The Tamyia Double Gearbox should be assembled using the 114.7:1 gear ratio (see 
 
 The Tamiya tank kit a rather cramped when it comes to placing an Arduino on board. adding a second tier is a good idea and can be done by using 1" standoffs at each of the four corners. Cut a board approximately the same size as the main platform and create a small 1" square hole on the new tier about 1 inch from the front to allow cables to get the the main tier. Secure the gearbox and the treads before mounting the new tier. 
 
+# Wiring up the Robotank
+<a href="https://github.com/LPRDev/RoboTank/blob/master/images/TankWireDiagram.png">
+<img src="https://github.com/LPRDev/RoboTank/blob/master/images/TankWireDiagram.png" align="right" width="25%" height="25%">
 
-
-
+Consider using cables to create a clean looking and durable Robot (See next section). This section will desribe the wiring which can be done with any type of wire. 

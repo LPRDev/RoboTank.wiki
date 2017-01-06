@@ -1,4 +1,4 @@
-<a href="https://github.com/LPRDev/RoboTank/blob/master/images/RobotTank1.jpg">
+<a href="https://github.com/LPRDev/RoboTank/blob/master/images/RoboTank1.png">
 <img src="https://github.com/LPRDev/RoboTank/blob/master/images/RoboTank1_Small.png" align="right" width="25%" height="25%">
 </a>
 #RoboTank
@@ -28,9 +28,17 @@ The Tamiya tank kit a rather cramped when it comes to placing an Arduino on boar
 
 Once the second tier has been attached, the Sonic Sensor mount can be attached. Use the screws that (hopefully) come with the mount to secure it to the board. The mount should also come with screws to attach the sensor itself. 
 
+Lastly drill holes for the standoffs to mount the Arduino. 1/2" standoffs should be sufficient to hold the Arduino. lay the Arduino on top of the top tier (USB port should point to the rear of the tank) and carefully place a pencil in each of the Arduino mounting host to make marks for the drill. Once the holes are made, screw in all four standoffs , and the Arduino. 
+
+# Prepare the prototype board
+
+Unfortunately the prototype board does have pass though headers to attach the cables to, so a prototype board is necessary. Break off 2 sets 4 pins from the 40 pin right angle header. Solder one set of header pins to the last row of holes facing the front of the prototype board on the right side (assuming the prototype board is mounted on top of the Arduino placed in the last step) and on on the left side.
+
+The row next to the head should connect to the header pin itself. Find the Tx, Rx, Ao, A1 , Vcc, and Gnd pins. Note the connections on the wiring diagram below for both the Sensor and Bluetooth shield and solder wires to connect all four pins on both connectors. When done connect the wires for the Sonic Sensor and bluetooth devices. Use a multimeter to verify the connections. When you have verifies the connections, you can mount the Prototype shield on top of the Arduino.   
+
 # Wiring up the Robotank
 <a href="https://github.com/LPRDev/RoboTank/blob/master/images/TankWireDiagram.png">
-<img src="https://github.com/LPRDev/RoboTank/blob/master/images/TankWireDiagram.png" align="right" width="25%" height="25%"></a>
+<img src="https://github.com/LPRDev/RoboTank/blob/master/images/TankWireDiagram.png" align="right" width="50%" height="50%"></a>
  
 ## Power
 Solder a wire from the positive battery lead to one side of the switch. Solder a second wire to the other side of the switch. Strip 1/4 inch off the second for powering the Arduino and motor shield.  
@@ -39,6 +47,9 @@ Solder a wire from the positive battery lead to one side of the switch. Solder a
 
 If you are using the power bank all you need is a USB cable. This will need to be cut to expose the wires. Once cut to the desired length (probably around 3 inches) strip off the last 1/2 inch of the outer cable layer . You should be able to find a the red power and black ground and strip 1/4 inch from both of those. These wires will go directly into the EXT_PWR connector on the LD293 (Red goes into + and Black goes int GND). Use the screws to secure the wires in place.  
 
-## Sonic Sensor
+## Attach the Shields
 
-## Bluetooth shield
+At this point the wiring should be completed and the shields can be mounted. Place the Motor shield on top of the Arduino (line up the back pins as not all the pins pass through). Next attach the 4 pin cable to the Sonic Sensor and the blue tooth sensor. Once again use a mutli meter to check the connection from the Arduino pins to the shield pins.
+
+At this point the RoboTank should be completely assembled.
+ 

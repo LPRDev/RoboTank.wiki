@@ -11,8 +11,9 @@
 | <a href="http://amzn.com/B01CNZ9EEC"> 4 pin to Jumper cable </a>            |    10.00    |
 | <a href="http://amzn.com/B00SUT4X6U "> 2500+ mah Power Bank </a>            |    10.00    |
 | <a href="http://amzn.com/B00W8YFSPI"> Assorted breadboard wires </a>        |     6.00    |
+| <a href="http://amzn.com/B01I0SORIE "> Nylon Standoffs and bolts </a>       |     9.00    |
 | <a href="http://amzn.com/B00ZBU736I"> Single Pole Single throw switch       |     2.00    |
-|  Total  (your exact costs may vary)                                         |    81.00    | 
+|  Total  (your exact costs may vary)                                         |    90.00    | 
 
 # Software (free)
 

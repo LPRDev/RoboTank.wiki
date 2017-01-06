@@ -11,7 +11,8 @@
 | <a href="http://amzn.com/B01CNZ9EEC"> 4 pin to Jumper cable </a>            |    10.00    |
 | <a href="http://amzn.com/B00SUT4X6U "> 2500+ mah Power Bank </a>            |    10.00    |
 | <a href="http://amzn.com/B00W8YFSPI"> Assorted breadboard wires </a>        |     6.00    |
-|  Total  (your exact costs may vary)                                         |    79.00    | 
+| <a href="http://amzn.com/B00ZBU736I"> Single Pole Single throw switch       |     2.00    |
+|  Total  (your exact costs may vary)                                         |    81.00    | 
 
 # Software (free)
 
@@ -19,14 +20,11 @@
 * <a href="https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en"> Blue Control android app </a>(free) </a>
 * <a href="https://www.arduino.cc/en/main/software">Arduino IDE</a>
 
-
 # Notes about the Arduino Prototype pictures
-The RoboTank prototype was built with an Arduino Mega (the Mega has 4 serial ports). It turns out that the SR04 can interface with the Arduinos Analog pins (e.g A0and A1), so the mega was not necessary. Instead any Arduino with a serial port and analog pins (suchas the Arduino Uno) should work fine. 
+The RoboTank prototype was built with an Arduino Mega (the Mega has 4 serial ports). It turns out that the SR04 can interface with the Arduinos Analog pins (e.g A0and A1), so the mega was not necessary. Instead any Arduino with a serial port and analog pins (such as the Arduino Uno) should work fine. 
 
 The RoboTank prototype was created using a 16 pin ribbon cable with an 8 pin socket connector in the opposite side (8 pins went unused). While this a good sturdy approach it forces one to buy a dozen or so connectors since they are not sold individually. An alternative approach is to purchase a cable with a 4 pin header that connects to the HC-05 sensor and to the HC-06 Blue tooth shield. You can find such a cable here: 
 * <a href="https://www.amazon.com/Cables-Grove-Female-Jumper-Grove-Conversion/dp/B01CNZ9EEC/ref=sr_1_7?s=electronics&ie=UTF8&qid=1483658938&sr=1-7&keywords=4+pin+ARDUINO+CONNECTOR"> Cables-Grove - 4 Pin Female Jumper To Grove 4 Pin Conversion Cable (5 Pcs Per Pack)</a>
 
-## USB Power Cable
-
-If you are using the power bank all you need is a USB cable. This will need to be cut to expose the wires. Once cut to the desired length (probably around 3 inches) strip off the last 1/2 inch of the outer cable layer . You should be able to find a the red power and black ground and strip 1/4 inch from both of those. These wires will go directly into the EXT_PWR connector on the LD293 (Red goes into + and Black goes int GND). Use the screws to secure the wires in place.  
+Also the Robotank prototype was originally created using a 6v NiCad battery pack. It has been updated to use a USB battery bank, but the pictures have not been updated.
 

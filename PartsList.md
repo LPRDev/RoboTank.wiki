@@ -2,17 +2,17 @@
 
 | Name (with Amazon link)                                              | Approx cost | 
 |----------------------------------------------------------------------|-------------|
-| <a href="amzm.com/B002DR3H5S"> Tamiya Tank  kit</a>                  |    15.00    |          
-| <a href="amzm.com/B001Q13BIU ">Tamiya double gear box </a>           |    10.00    |
-| <a href="amzm.com/B00SZSFFY0 ">Arduino UNO R3 </a>                   |     9.00    |
-| <a href="amzm.com/B00SZSFFY0 ">Motor Shield (LD293)</a>              |     8.00    |
-| <a href="amzm.com/B01N0G8BCV ">HC-SR04 Sonic Sensor with Bracket</a> |     3.00    |
-| <a href="amzm.com/B00XDNBV8Q"> HC-06 bluetooth shield </a>           |     8.00    |
-| <a href="amzm.com/B00XDNBV8Q"> HC-06 bluetooth shield </a>           |     8.00    |
-| <a href="amzm.com/B01CNZ9EEC"> 4 pin to Jumper cable </a>            |    10.00    |
-| <a href="amzm.com/B00W8YFSPI"> Assorted breadboard wires </a>        |     6.00    |
+| <a href="http://amzm.com/B002DR3H5S"> Tamiya Tank  kit</a>                  |    15.00    |          
+| <a href="http://amzm.com/B001Q13BIU ">Tamiya double gear box </a>           |    10.00    |
+| <a href="http://amzm.com/B00SZSFFY0 ">Arduino UNO R3 </a>                   |     9.00    |
+| <a href="http://amzm.com/B00SZSFFY0 ">Motor Shield (LD293)</a>              |     8.00    |
+| <a href="http://amzm.com/B01N0G8BCV ">HC-SR04 Sonic Sensor with Bracket</a> |     3.00    |
+| <a href="http://amzm.com/B00XDNBV8Q"> HC-06 bluetooth shield </a>           |     8.00    |
+| <a href="http://amzm.com/B00XDNBV8Q"> HC-06 bluetooth shield </a>           |     8.00    |
+| <a href="http://amzm.com/B01CNZ9EEC"> 4 pin to Jumper cable </a>            |    10.00    |
+| <a href="http://amzm.com/B00W8YFSPI"> Assorted breadboard wires </a>        |     6.00    |
  
- 
+
 Software
 
 * <a href="https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en"> Blue Control android app </a>(free)

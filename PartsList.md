@@ -17,7 +17,7 @@
 | <a href="http://amzn.com/B00ZBU736I"> Single Pole Single throw switch       |     2.00    |
 |  Total  (your exact costs may vary)                                         |   108.00    | 
 
-Note: This list includes parts not part of the original prototype built since some of the cabling parts used cannot be purchased in single quantities. These parts should work, but as with any open source project there are no guarantees. 
+Note: This list includes parts not part of the original prototype built since some of the cabling parts used cannot be purchased in single quantities. This list substitutes the Arduino Uno from the Arduino Mega to reduce the cost. These parts should work, but as with any open source project there are no guarantees. 
 
 # Software (free)
 

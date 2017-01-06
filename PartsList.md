@@ -14,11 +14,13 @@
 | <a href="http://amzn.com/B00SUT4X6U "> 2500+ mah Power Bank </a>            |    10.00    |
 | <a href="http://amzn.com/B00W8YFSPI"> Assorted breadboard wires </a>        |     6.00    |
 | <a href="http://amzn.com/B01I0SORIE "> Nylon Standoffs and bolts </a>       |     9.00    |
-| <a href="http://amzn.com/B00ZBU736I"> Single Pole Single throw switch       |     2.00    |
+| <a href="http://amzn.com/B00ZBU736I"> Single Pole Single throw switch</a>       |     2.00    |
 |  Total  (your exact costs may vary)                                         |   108.00    | 
 
 Note: This list includes parts not part of the original prototype built since some of the cabling parts used cannot be purchased in single quantities. This list substitutes the Arduino Uno from the Arduino Mega to reduce the cost. These parts should work, but as with any open source project there are no guarantees. 
 
+Note that for $10 mor one can order the <a href="http://amzn.com/B008MTZQYG">Arduino Mega, Protoype board, and LD293  instead of the Arduino Uno and its protype board.</a>
+ 
 # Software (free)
 
 * <a href="https://github.com/LPRDev/RoboTank"> RoboTank </a>

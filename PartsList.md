@@ -1,6 +1,27 @@
-#Cables
+# Hardware
 
-## Shield Cables
+| Name (with Amazon link)                                              | Approx cost | 
+|----------------------------------------------------------------------|-------------|
+| <a href="amzm.com/B002DR3H5S"> Tamiya Tank  kit</a>                  |    15.00    |          
+| <a href="amzm.com/B001Q13BIU ">Tamiya double gear box </a>           |    10.00    |
+| <a href="amzm.com/B00SZSFFY0 ">Arduino UNO R3 </a>                   |     9.00    |
+| <a href="amzm.com/B00SZSFFY0 ">Motor Shield (LD293)</a>              |     8.00    |
+| <a href="amzm.com/B01N0G8BCV ">HC-SR04 Sonic Sensor with Bracket</a> |     3.00    |
+| <a href="amzm.com/B00XDNBV8Q"> HC-06 bluetooth shield </a>           |     8.00    |
+| <a href="amzm.com/B00XDNBV8Q"> HC-06 bluetooth shield </a>           |     8.00    |
+| <a href="amzm.com/B01CNZ9EEC"> 4 pin to Jumper cable </a>            |    10.00    |
+| <a href="amzm.com/B00W8YFSPI"> Assorted breadboard wires </a>        |     6.00    |
+ 
+ 
+Software
+
+* <a href="https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en"> Blue Control android app </a>(free)
+
+
+
+# Notes about the Arduino Prototype pictures
+The RoboTank prototype was built with an Arduino Mega (the Mega has 4 serial ports). It turns out that the SR04 can interface with the Arduinos Analog pins (e.g A0and A1), so the mega was not necessary. Instead any Arduino with a serial port and analog pins (suchas the Arduino Uno) should work fine. 
+
 The RoboTank prototype was created using a 16 pin ribbon cable with an 8 pin socket connector in the opposite side (8 pins went unused). While this a good sturdy approach it forces one to buy a dozen or so connectors since they are not sold individually. An alternative approach is to purchase a cable with a 4 pin header that connects to the HC-05 sensor and to the HC-06 Blue tooth shield. You can find such a cable here: 
 * <a href="https://www.amazon.com/Cables-Grove-Female-Jumper-Grove-Conversion/dp/B01CNZ9EEC/ref=sr_1_7?s=electronics&ie=UTF8&qid=1483658938&sr=1-7&keywords=4+pin+ARDUINO+CONNECTOR"> Cables-Grove - 4 Pin Female Jumper To Grove 4 Pin Conversion Cable (5 Pcs Per Pack)</a>
 

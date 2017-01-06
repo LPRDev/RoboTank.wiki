@@ -52,4 +52,7 @@ If you are using the power bank all you need is a USB cable. This will need to b
 At this point the wiring should be completed and the shields can be mounted. Place the Motor shield on top of the Arduino (line up the back pins as not all the pins pass through). Next attach the 4 pin cable to the Sonic Sensor and the blue tooth sensor. Once again use a mutli meter to check the connection from the Arduino pins to the shield pins.
 
 At this point the RoboTank should be completely assembled.
- 
+
+# Installing the Software
+
+Once this repo has been cloned, an Arduino project can be created using the Arduino IDE. The file to ipn in Robotank.ino since the IDE will rebuild the sketch based upon that file. Verify the sketch to make sure the files have downloaded properly. The software can be loaded into the Arduino from the IDE using a simple USB cable. Once the software is loaded, power off the Arduino and it should be ready for its first run.. 

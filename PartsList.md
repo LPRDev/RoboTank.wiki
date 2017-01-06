@@ -19,7 +19,7 @@
 
 Note: This list includes parts not part of the original prototype built since some of the cabling parts used cannot be purchased in single quantities (e.g. the ribbon cable connectors). This list substitutes the Arduino Uno from the Arduino Mega to reduce the cost. These parts should work, but as with any open source project there are no guarantees. 
 
-Note that for $10 mor one can order the <a href="http://amzn.com/B008MTZQYG">Arduino Mega, Protoype board, and LD293 </a> instead of the Arduino Uno and its protype board.
+Note that for $10 more one can order the <a href="http://amzn.com/B008MTZQYG">Arduino Mega, prototype board, and LD293 </a> instead of the Arduino Uno and its prototype board.
  
 # Software (free)
 
@@ -30,7 +30,7 @@ Note that for $10 mor one can order the <a href="http://amzn.com/B008MTZQYG">Ard
 # Notes about the Arduino Prototype pictures
 The RoboTank prototype was built with an Arduino Mega (the Mega has 4 serial ports). It turns out that the SR04 can interface with the Arduinos Analog pins (e.g A0and A1), so the mega was not necessary. Instead any Arduino with a serial port and analog pins (such as the Arduino Uno) should work fine. 
 
-The RoboTank prototype was created using a 16 pin ribbon cable with an 8 pin socket connector in the opposite side (8 pins went unused). While this a good sturdy approach it forces one to buy a dozen or so connectors since they are not sold individually. The alternative approach suggested is to purchase a cable with a 4 pin header that connects to the HC-05 sensor and to the HC-06 Blue tooth shield , but provide jumoers on the other that connect to a right angle male pin header strip.   
+The RoboTank prototype was created using a 16 pin ribbon cable with an 8 pin socket connector in the opposite side (8 pins went unused). While this a good sturdy approach it forces one to buy a dozen or so connectors since they are not sold individually. The alternative approach suggested is to purchase a cable with a 4 pin header that connects to the HC-05 sensor and to the HC-06 Blue tooth shield , but provide jumpers on the other that connect to a right angle male pin header strip.   
 
 
 Also the Robotank prototype was originally created using a 6v NiCad battery pack. It has been updated to use a USB battery bank, but the pictures have not been updated.

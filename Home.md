@@ -6,7 +6,7 @@
 This wiki will outline the steps to recreate the RoboTank
 
 # Get the parts
-  The <a href="https://github.com/LPRDev/RoboTank/wiki/PartsList"> RoboTank parts list page</a> has detials on what can be used to recreate the RoboTank. Substitutions to these can be made as needed.
+  The <a href="https://github.com/LPRDev/RoboTank/wiki/PartsList"> RoboTank parts list page</a> has details on what can be used to recreate the RoboTank. Substitutions to these can be made as needed.
   
 # Build the Tamiya Double gear box
 <a href="http://www.tamiya.com/english/products/70168double_gearbox/top.jpg">

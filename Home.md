@@ -1,6 +1,8 @@
 <a href="https://github.com/LPRDev/RoboTank/blob/master/images/RoboTank1.png">
 <img src="https://github.com/LPRDev/RoboTank/blob/master/images/RoboTank1_Small.png" align="right" width="25%" height="25%">
 </a>
+
+# Building the RoboTank
 This wiki outlines the steps to recreate the RoboTank
 
 # Get the parts
@@ -50,7 +52,7 @@ If you are using the power bank all you need is a USB cable. This will need to b
 
 ## Attach the Shields
 
-<a href="https://g<a href="https://github.com/LPRDev/RoboTank/blob/master/images/100_9311.jpg">
+<a href="https://github.com/LPRDev/RoboTank/blob/master/images/100_9311.jpg">
 <img src="https://github.com/LPRDev/RoboTank/blob/master/images/100_9311.jpg" align="right" width="25%" height="25%"></a>
 At this point the wiring should be completed and the shields can be mounted. Place the Motor shield on top of the Arduino (line up the back pins as not all the pins pass through). Next attach the 4 pin cable to the Sonic Sensor and the blue tooth sensor. Once again use a mutli meter to check the connection from the Arduino pins to the shield pins.
 

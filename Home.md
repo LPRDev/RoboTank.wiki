@@ -12,7 +12,7 @@ This wiki will outline the steps to recreate the RoboTank
 <a href="http://www.tamiya.com/english/products/70168double_gearbox/top.jpg">
 <img src="http://www.tamiya.com/english/products/70168double_gearbox/top.jpg" align="left" width="25%" height="25%">
 </a>
-The <a href=Tracked Vehicle Chassis Kit> Tamiya Tracked Vehicle Chassis Kit</a> (aka the "Tank" kit) comes with a single motor gear box. To allow the tank to turn its necessary to to the <a href="http://www.tamiya.com/english/products/70168double_gearbox/index.htm"> Tamiya double gear box kit. 
+The <a href=Tracked Vehicle Chassis Kit> Tamiya Tracked Vehicle Chassis Kit</a> (aka the "Tank" kit) comes with a single motor gear box. To allow the tank to turn its necessary to to the <a href="http://www.tamiya.com/english/products/70168double_gearbox/index.htm"> Tamiya double gear box kit</a>. 
 
 The Tamyia Double Gearbox should be assembled using the 114.7:1 gear ratio (see the instructions that come with the kit). Using a lower gear ration proved to be too much for the small motors to handle. The Gearbox can be reconfigured to one of four gear ratio settings. To get higher speeds on can reconfigure the box for a lower gear ratio, however the tank may be difficult to start and may shorten the battery life.
 

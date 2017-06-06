@@ -1,9 +1,7 @@
 <a href="https://github.com/LPRDev/RoboTank/blob/master/images/RoboTank1.png">
 <img src="https://github.com/LPRDev/RoboTank/blob/master/images/RoboTank1_Small.png" align="right" width="25%" height="25%">
 </a>
-# RoboTank
-
-This wiki will outline the steps to recreate the RoboTank
+This wiki outlines the steps to recreate the RoboTank
 
 # Get the parts
   The <a href="https://github.com/LPRDev/RoboTank/wiki/PartsList"> RoboTank parts list page</a> has details on what can be used to recreate the RoboTank. Substitutions to these can be made as needed.
